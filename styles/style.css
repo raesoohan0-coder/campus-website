@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css?family=Quicksand:400,700&display=swap');
+
+
+* {
+  box-sizing: border-box;
+}
+
+header {
+  display: inline;
+}
+
+header h1 {
+  color: #c82f2f;
+  transition: all 0.3s ease;
+}
+
+.byg {
+  color: #c82f2f;
+  transition: all 0.3s ease;
+}
+
+
+header h1:hover {
+  font-weight: bold;
+  /* teks jadi tebal */
+  color: #020202;
+  /* warna berubah */
+  transform: scale(1.05);
+  /* sedikit membesar */
+  cursor: pointer;
+  /* kursor berubah jadi tangan */
+}
+
+.byg :hover {
+  font-weight: bold;
+  /* teks jadi tebal */
+  color: #020202;
+  /* warna berubah */
+  transform: scale(1.05);
+  /* sedikit membesar */
+  cursor: pointer;
+  /* kursor berubah jadi tangan */
+}
+
+body {
+  font-family: 'Roboto Condensed', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+#language-switcher {
+  background-color: #ffc107;
+  position: static;
+  padding: 5px;
+  top: 0;
+  z-index: 100;
+}
+
+#language-switcher a {
+  color: #333333;
+  /* <--- Warna teks untuk link */
+  text-decoration: none;
+}
+
+nav {
+  background-color: #ffc107;
+  padding: 5px;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background-color: #505050;
+}
+
+
+nav ul {
+  padding-inline: 4rem;
+  display: flex;
+  gap: 2rem;
+}
+
+nav li {
+  list-style-type: none;
+}
+
+nav a {
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+  color: white;
+}
+
+nav a:hover {
+  font-weight: bold;
+}
+
+
+main {
+  padding: 20px;
+  /* display: flex; */
+  /* gap: 1.5rem; */
+
+  /* Ganti display: flex menjadi block atau hapus properti display sama sekali */
+  display: block;
+  margin: 0 auto;
+
+  /* Hapus juga properti Flexbox lainnya */
+  gap: initial;
+
+}
+
+aside {
+  /* flex: 1; */
+  width: 300px;
+  /* Contoh: Lebar tetap 300px (terlihat kecil seperti di gambar) */
+
+  /* Tengahkan card profil di bawah konten utama (opsional) */
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+h2 {
+  color: #ffc107;
+}
+
+h3 {
+  color: #ffc107;
+}
+
+#content {
+  /* flex: 5;
+
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1rem 2rem; */
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.konten:hover {
+  background-color: #dad18c;
+  /* warna berubah lembut */
+  box-shadow: 0 0 12px rgba(204, 221, 234, 0.2);
+  transform: scale(1.02);
+}
+
+/* .pertama {
+  font-size: 20px;
+  padding: 10px;
+  background-color: #ffffff;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  display: flex;
+
+} */
+
+.pertama {
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  font-size: 20px;
+  padding: 10px;
+  background-color: #ffffff;
+}
+
+.header-logo {
+  width: 190px !important;
+  height: auto;
+  margin-right: 0px;
+}
+
+.judul-teks {
+  text-align: center;
+}
+
+.judul-teks h1 {
+  margin-bottom: 5px;
+}
+
+.profile header {
+  text-align: center;
+}
+
+.featured-image {
+  width: 100%;
+  max-height: 450px;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.header-logo {
+  /* Atur ukuran logo */
+  width: 80px;
+  height: auto;
+
+  /* Beri jarak di sebelah kanan logo agar tidak menempel ke teks */
+  margin-right: 0px;
+  display: flex;
+
+}
+
+.profile img {
+  width: 200px;
+}
+
+.card {
+  box-shadow: 0 2px 8px 2px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 20px;
+}
+
+footer {
+  padding: 20px;
+  color: #fff;
+  background-color: #ffc107;
+}
+
+@media screen and (max-width: 1200px) {
+  main {
+    flex-flow: column nowrap;
+  }
+
+  main aside {
+    align-self: center;
+  }
+}
+
+/* tampilan yang responsif untuk layar kecil */
+@media screen and (max-width: 768px) {
+  nav ul {
+    justify-content: center;
+  }
+
+  main aside {
+    align-self: stretch;
+  }
+
+  .parallax {
+    background-image: url('image/unsri_landmark.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+  }
+
+  .social-links {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .social-links a {
+    margin: 0 8px;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+
+  /* Warna tiap ikon */
+  .ig-link i {
+    color: #E1306C;
+  }
+
+  /* Instagram pink */
+  .fb-link i {
+    color: #1877F2;
+  }
+
+  /* X (Twitter baru) hitam */
+  .yt-link i {
+    color: #FF0000;
+  }
+
+  /* YouTube merah */
+
+  /* Efek hover umum */
+  .social-links a:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+
+  details {
+    width: 300px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+  }
+
+  summary {
+    font-weight: bold;
+    color: blue;
+    cursor: pointer;
+  }
+
+  details[open] summary {
+    color: darkblue;
+  }
+
+  details p {
+    background-color: #f0f0f0;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 6px;
+  }
+
+
+}
